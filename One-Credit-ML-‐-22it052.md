@@ -26,6 +26,8 @@ Step 8:Run commands:
 Step 9:Run `git commit -m "Added 22IT052.txt"`
 ![Screenshot 2025-02-23 125533](https://github.com/user-attachments/assets/b29e7921-3e42-4cf6-8e22-f5d0f733b5a5)
 
+Step 10: Run `git log` 
+![image](https://github.com/user-attachments/assets/3f9fcf48-c648-47c0-910a-7c0b40b9e59b)
 
 
 
