@@ -31,6 +31,16 @@ Step 10: Run `git log`
 
 # GITHUB INTRO:
 
+Go to the home page and click the repository
+copy the commands and run in that terminal
+
+Step 1:Run `git remote add origin https://github.com/VarunaPriya-17/22IT052.git`
+
+Step 2:Run `git branch`
+Run ` git branch -M main`
+![Screenshot 2025-02-23 142711](https://github.com/user-attachments/assets/ad8b1d6a-0180-4eea-9489-1d8e23d41bfc)
+
+
 
 
 
