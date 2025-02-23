@@ -55,6 +55,10 @@ Step 4:Refresh the page
 Step 5:Open the file (Text file displayed that we created)
 ![Screenshot 2025-02-23 144008](https://github.com/user-attachments/assets/95627977-5a30-4206-8cbe-0fe52d0d3f5b)
 
+# DOCKER INTRO
+
+step 1:Run `docker --vrersion`
+![image](https://github.com/user-attachments/assets/cc7b41a8-fef9-48dd-bd6b-831dbade2e58)
 
 
 
