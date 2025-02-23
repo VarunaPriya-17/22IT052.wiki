@@ -15,14 +15,18 @@ Step 6:Run `git init`
 ![image](https://github.com/user-attachments/assets/662a1009-0f40-4e61-b7a6-2356722a314f)
 
 Step 7:Run `git add .\22IT052.txt`
-![Screenshot 2025-02-23 124828](https://github.com/user-attachments/assets/ac07711f-d5b8-4fb1-abf8-2b8d0ba906a3)
+![Screenshot 2025-02-23 124828](https://github.com/user-attachments/assets/4a98e308-a409-44df-9c81-a2a011fd5a78)
 
 Step 8:Run commands:
 `git config --global user.name "VarunaPriya-17"`
 `git config --global user.email "varunadivid@gmail.com"`
-![Screenshot 2025-02-23 125413](https://github.com/user-attachments/assets/5ad577fb-70a4-4f21-b449-bae28733878b)
+![Screenshot 2025-02-23 125413](https://github.com/user-attachments/assets/3d75d74e-d613-4136-b24e-5b4434d9ff57)
 
-Step 9:Run
+Step 9:Run `git commit -m "Added 22IT052.txt"`
+![Screenshot 2025-02-23 125533](https://github.com/user-attachments/assets/b29e7921-3e42-4cf6-8e22-f5d0f733b5a5)
+
+
+
 
 
 
