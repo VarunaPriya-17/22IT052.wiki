@@ -1,8 +1,9 @@
 **## Step 1:Git installation**
 ![image](https://github.com/user-attachments/assets/8082265d-6ca5-43cd-a39c-652ca38c780c)
 
-**## Step 2:Docker Installation**
+**## Step 2:Docker Installation and DockerHub signUp**
 ![image](https://github.com/user-attachments/assets/11d012b2-d5db-474b-8e8a-8966e6557ec5)
+![Screenshot 2025-02-23 122452](https://github.com/user-attachments/assets/aa77cf1d-48a7-41d3-aed6-4a76b6ac4a68)
 
 _### Step 3:Github repository_ 
 name:22IT052
