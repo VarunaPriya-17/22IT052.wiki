@@ -29,6 +29,8 @@ Step 9:Run `git commit -m "Added 22IT052.txt"`
 Step 10: Run `git log` 
 ![image](https://github.com/user-attachments/assets/3f9fcf48-c648-47c0-910a-7c0b40b9e59b)
 
+# GITHUB INTRO:
+
 
 
 
