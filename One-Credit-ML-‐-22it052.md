@@ -7,5 +7,13 @@
 _### Step 3:Github repository_ 
 name:22IT052
 
+Step 4:Create a Directory called 22it052
+
+Step 5:Open Terminal
+
+Step 6:Run `git init`
+![image](https://github.com/user-attachments/assets/662a1009-0f40-4e61-b7a6-2356722a314f)
+
+
 
 
