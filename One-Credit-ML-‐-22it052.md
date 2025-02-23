@@ -43,14 +43,14 @@ Run ` git branch -M main`
 Step 3: Run `git push -u origin main`
 ![Screenshot 2025-02-23 143927](https://github.com/user-attachments/assets/5f589306-a1fc-41ca-84c4-c3ef58fed2a4)
 
-This will redirect you to the browser
-Authenticate and open the gitHub
+This will redirect you to the browser, 
+Click->Authenticate and open the gitHub
 ![Screenshot 2025-02-23 143942](https://github.com/user-attachments/assets/15a0c6c9-7bfb-48c1-848c-ba967d57af5d)
 
 Step 4:Refresh the page
 ![Screenshot 2025-02-23 143957](https://github.com/user-attachments/assets/3e835650-becd-4827-8784-9948a34e4d1e)
 
-Step 5:Open the file (Text file we created)
+Step 5:Open the file (Text file displayed that we created)
 ![Screenshot 2025-02-23 144008](https://github.com/user-attachments/assets/95627977-5a30-4206-8cbe-0fe52d0d3f5b)
 
 
