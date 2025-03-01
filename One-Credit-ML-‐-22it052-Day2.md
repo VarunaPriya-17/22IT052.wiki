@@ -8,7 +8,7 @@ DockerFile --> DockerImage --> DockerContainer
 4.Container
 5.Docker Hub
 
-_Step 1:_SignIn to docker
+_Step 1:_ SignIn to docker
 ![image](https://github.com/user-attachments/assets/e15dea56-ef1e-43f2-a623-6aed37a8d811)
 
 _Step 2:_check docker is running or not
