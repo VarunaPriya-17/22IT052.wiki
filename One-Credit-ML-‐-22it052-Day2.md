@@ -33,6 +33,12 @@ Step 7: Run `docker pull hello-world`
 Step 8:Run `docker images`
 ![image](https://github.com/user-attachments/assets/dfffecf5-033d-4be1-adc6-fd816e9e4415)
 
+Step 9:Run`docker rmi nginx`
+To delete and image from the docker
+rmi-->remove image
+![image](https://github.com/user-attachments/assets/b6e3a802-a9a0-4f7b-a854-437bbd4cc88c)
+
+
 
 
 
