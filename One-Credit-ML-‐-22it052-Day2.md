@@ -59,6 +59,7 @@ Check wheather the container is avail
 After this,
 The hello-world image is available in the docker desktop!
 (Run -> `docker run hello-world` )
+![image](https://github.com/user-attachments/assets/5869a0ed-e503-443d-87e9-36add14e36ec)
 
 **Step 15:** Run `docker pull docker/getting-started`
 ![image](https://github.com/user-attachments/assets/689f299a-f17d-4941-afa3-277f9c1d78c7)
@@ -78,9 +79,22 @@ The hello-world image is available in the docker desktop!
 **Step 20:** Run `docker ps -a`
 ![image](https://github.com/user-attachments/assets/5c360e24-5c9a-4106-967c-ef6f689c13ab)
 
+**Step 21:** Run `docker container ps`
+_To check the port_
+![image](https://github.com/user-attachments/assets/b286c085-492f-4c5d-918d-4d33edec74e6)
 
+**Step 22:** Run `docker run -d -p 80:80 docker/getting-started`
+when the website is get from another dept
+![image](https://github.com/user-attachments/assets/9cdd0206-c0be-4244-819c-36e4613d944f)
 
+**Step 23:** Run `docker run -d -p 52:80 docker/getting-started`
+_To change the port number as our wish_ 
+Change the number --> 
+-p host_port:container-port(-p 52:80)
+![image](https://github.com/user-attachments/assets/19ea25ad-8a6a-4c80-b169-c82a7417b5eb)
 
+**Step 24:** Run _localhost:52_ in the browser
+![image](https://github.com/user-attachments/assets/9ef24709-9eb0-403d-beeb-14e15809167c)
 
 
 
