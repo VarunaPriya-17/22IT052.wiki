@@ -96,6 +96,28 @@ when the website is get from another dept
 **Step 24:** Run _localhost:52_ in the browser
 ![image](https://github.com/user-attachments/assets/9ef24709-9eb0-403d-beeb-14e15809167c)
 
+**Step 25:** Run `docker login`
+![image](https://github.com/user-attachments/assets/8bc0c4f0-7d15-49bb-9fd4-9719b7751baf)
+
+**Step 26:** Run `docker logout`
+![image](https://github.com/user-attachments/assets/22570291-e848-473d-9c10-95da4389d7a5)
+
+Step 27:Create an python file
+![image](https://github.com/user-attachments/assets/f26e89b8-edbe-4a3a-8522-b006cbac72e4)
+
+Step 28:
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
