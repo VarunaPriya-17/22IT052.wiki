@@ -27,7 +27,11 @@ docker image(download)
 Step 6:Run `docker images` or `docker image ls`
 ![image](https://github.com/user-attachments/assets/ac30afdb-2b9f-4d71-b093-08e3f84d0f82)
 
+Step 7: Run `docker pull hello-world`
+![image](https://github.com/user-attachments/assets/24a11b05-2ff8-4738-bd34-61badba7a016)
 
+Step 8:Run `docker images`
+![image](https://github.com/user-attachments/assets/dfffecf5-033d-4be1-adc6-fd816e9e4415)
 
 
 
