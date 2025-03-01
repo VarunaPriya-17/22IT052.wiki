@@ -102,10 +102,19 @@ when the website is get from another dept
 **Step 26:** Run `docker logout`
 ![image](https://github.com/user-attachments/assets/22570291-e848-473d-9c10-95da4389d7a5)
 
-Step 27:Create an python file
+**Step 27:** Create an python file 
 ![image](https://github.com/user-attachments/assets/f26e89b8-edbe-4a3a-8522-b006cbac72e4)
 
-Step 28:
+**Step 28:** Uploaded in the gitHub
+![image](https://github.com/user-attachments/assets/bb817c24-d991-4ee4-9811-d6642c725481)
+
+**Step 29:** Run the python file
+in vs code-->pip install flask, python hello-world.py
+or else
+Run in pycharm and enter /getdeatils
+![image](https://github.com/user-attachments/assets/1d36572e-82f3-4447-9d3a-c173c84d9692)
+![image](https://github.com/user-attachments/assets/414dce9c-8f14-485c-8e4d-56f0d68f4194)
+
 
 
 
