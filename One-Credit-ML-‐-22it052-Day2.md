@@ -17,5 +17,7 @@ Step 2:check docker is running or not
 Step 3:Run `docker version` in commandPrompt
 ![image](https://github.com/user-attachments/assets/c3cd69dc-b349-4675-98df-454cb3a965a5)
 
+Step 4:Run `docker images`
+![image](https://github.com/user-attachments/assets/77d0ec11-dadf-4d89-a476-923549d51291)
 
 
