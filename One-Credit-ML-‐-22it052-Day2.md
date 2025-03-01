@@ -2,11 +2,12 @@
 DockerFile --> DockerImage --> DockerContainer
 
 ## _Docker Analogy_
-1.DockerFile
-2.Dependencies
-3.Building the image
-4.Container
-5.Docker Hub
+
+1. DockerFile
+2. Dependencies
+3. Building the image
+4. Container
+5. Docker Hub
 
 **Step 1:** SignIn to docker
 ![image](https://github.com/user-attachments/assets/e15dea56-ef1e-43f2-a623-6aed37a8d811)
@@ -42,7 +43,7 @@ rmi-->remove image
 This creates the _Container_
 ![image](https://github.com/user-attachments/assets/ae0c25a1-22d6-465e-825f-1cf447f78824)
 
-**Step 10:** Run `docker ps` or `docker container ls`
+**Step 11:** Run `docker ps` or `docker container ls`
 ![image](https://github.com/user-attachments/assets/647e862d-ad3a-4100-81fc-fcbb356c51e6)
 
 **Step 12:** Run `docker ps -a`
@@ -59,6 +60,23 @@ After this,
 The hello-world image is available in the docker desktop!
 (Run -> `docker run hello-world` )
 
+**Step 15:** Run `docker pull docker/getting-started`
+![image](https://github.com/user-attachments/assets/689f299a-f17d-4941-afa3-277f9c1d78c7)
+
+**Step 16:** Run `docker images` or `docker image ls`
+![image](https://github.com/user-attachments/assets/b3bced10-fdda-4b89-82b5-ddf563e3bdf4)
+
+**Step 17:** Run `docker run docker/getting-started`
+![image](https://github.com/user-attachments/assets/5d7c9201-8665-4aad-9b93-ef334e76bd92)
+
+**Step 18:** Run `docker run -d docker/getting-started`
+![image](https://github.com/user-attachments/assets/0fb03268-5ac9-4224-a9af-bf5ad8e8d1b7)
+
+**Step 19:** Run `docker ps`
+![image](https://github.com/user-attachments/assets/2be380ae-1efc-4fa0-bc0e-c03805ce353f)
+
+**Step 20:** Run `docker ps -a`
+![image](https://github.com/user-attachments/assets/5c360e24-5c9a-4106-967c-ef6f689c13ab)
 
 
 
