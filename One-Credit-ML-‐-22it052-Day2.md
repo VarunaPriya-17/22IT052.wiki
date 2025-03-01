@@ -88,9 +88,9 @@ when the website is get from another dept
 ![image](https://github.com/user-attachments/assets/9cdd0206-c0be-4244-819c-36e4613d944f)
 
 **Step 23:** Run `docker run -d -p 52:80 docker/getting-started`
-_To change the port number as our wish_ 
-Change the number --> 
--p host_port:container-port(-p 52:80)
+* _To change the port number as our wish_ 
+* Change the number --> 
+* -p host_port:container-port(-p 52:80)
 ![image](https://github.com/user-attachments/assets/19ea25ad-8a6a-4c80-b169-c82a7417b5eb)
 
 **Step 24:** Run _localhost:52_ in the browser
