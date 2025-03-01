@@ -20,4 +20,16 @@ Step 3:Run `docker version` in commandPrompt
 Step 4:Run `docker images`
 ![image](https://github.com/user-attachments/assets/77d0ec11-dadf-4d89-a476-923549d51291)
 
+Step 5:Run `docker pull nginx`
+docker image(download)
+![image](https://github.com/user-attachments/assets/49d406d7-96a0-46b6-8d67-e79d8c43784c)
+
+Step 6:Run `docker images` or `docker image ls`
+![image](https://github.com/user-attachments/assets/ac30afdb-2b9f-4d71-b093-08e3f84d0f82)
+
+
+
+
+
+
 
