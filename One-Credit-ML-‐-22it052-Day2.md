@@ -39,7 +39,30 @@ rmi-->remove image
 ![image](https://github.com/user-attachments/assets/b6e3a802-a9a0-4f7b-a854-437bbd4cc88c)
 
 **Step 10:** Run `docker run hello-world`
+This creates the _Container_
 ![image](https://github.com/user-attachments/assets/ae0c25a1-22d6-465e-825f-1cf447f78824)
+
+**Step 10:** Run `docker ps` or `docker container ls`
+![image](https://github.com/user-attachments/assets/647e862d-ad3a-4100-81fc-fcbb356c51e6)
+
+**Step 12:** Run `docker ps -a`
+![image](https://github.com/user-attachments/assets/33da3dbf-c59a-4a09-bf7c-914e7609c109)
+
+**step 13:** Run `docker rm 94dee5e0bddf`
+container id --> _To Delete container_
+![image](https://github.com/user-attachments/assets/94ac92da-c0e8-411a-84d3-5cd1c261d526)
+
+**Step 14:** Run `docker ps -a`
+Check wheather the container is avail
+![image](https://github.com/user-attachments/assets/94db9063-45d0-405d-a346-6b94eb73d5ae)
+After this,
+The hello-world image is available in the docker desktop!
+(Run -> `docker run hello-world` )
+
+
+
+
+
 
 
 
