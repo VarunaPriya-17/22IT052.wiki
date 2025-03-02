@@ -20,4 +20,7 @@ Run `docker images`
 **Step 6:** Then Run `docker login`
 ![image](https://github.com/user-attachments/assets/48fd3611-c205-412e-aa7d-487752c598a6)
 
+**Step 7:** Run `docker push varunapriyas/22it052-docker`
+![image](https://github.com/user-attachments/assets/1f16efb7-85e0-43fc-9396-a8e61b840245)
+
 
