@@ -1,3 +1,5 @@
+**ML concepts:**
+
 Step 1: Run `python ml-model.py` file
 ![image](https://github.com/user-attachments/assets/638c9680-1bc1-4f29-8116-45cb23c88805)
 
@@ -15,3 +17,7 @@ After commit:
 click on myjobs:
 ![Screenshot 2025-03-08 125640](https://github.com/user-attachments/assets/778bea44-4fc3-4a9a-bff3-a3f2cb13edba)
 ![Screenshot 2025-03-08 125627](https://github.com/user-attachments/assets/1ff5bdbc-3393-4a0b-849c-dbbd5dc41341)
+
+
+
+
